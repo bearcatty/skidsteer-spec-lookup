@@ -1,0 +1,32 @@
+{
+  "name": "skidsteer-spec-lookup",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI and MIT dataset for skid steer and compact track loader operating weight, ROC, hydraulic flow, and tire/track specs.",
+  "type": "module",
+  "license": "MIT",
+  "main": "./src/index.mjs",
+  "exports": {
+    ".": "./src/index.mjs",
+    "./data": "./data/loaders.json"
+  },
+  "bin": {
+    "skidsteer": "./bin/skidsteer.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "test": "node --test test/test.mjs"
+  },
+  "keywords": [
+    "skidsteer",
+    "ctl",
+    "compact-track-loader",
+    "bobcat",
+    "caterpillar",
+    "kubota",
+    "hydraulics",
+    "roc",
+    "equipment-specs"
+  ]
+}
